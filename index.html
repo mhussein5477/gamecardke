@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Premium PlayStation & Xbox Gift Cards. Delivered to your email within 6–24 hours." />
+  <title>GameCards KE — PlayStation &amp; Xbox Gift Cards</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── Canvas Particles Background ─── -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ─── Navigation ─── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <div class="logo-icon">
+          <i class="fas fa-gamepad"></i>
+        </div>
+        <span class="logo-text">Game<span class="logo-accent">Cards</span> KE</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+        <li><a href="#order" class="nav-link">Order Now</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/254795659576" target="_blank" class="btn btn-whatsapp nav-whatsapp">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ─── Hero ─── -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-bolt"></i> Fast Delivery · 6–24 Hours
+        </div>
+        <h1 class="hero-title">
+          Level Up Your<br />
+          <span class="gradient-text">Gaming Experience</span>
+        </h1>
+        <p class="hero-subtitle">
+          Premium PlayStation Plus &amp; Xbox Game Pass subscriptions, plus PSN &amp; Xbox Gift Cards. Delivered straight to your inbox — fast, safe &amp; reliable.
+        </p>
+        <div class="hero-cta">
+          <a href="#products" class="btn btn-primary btn-lg">
+            <i class="fas fa-shopping-bag"></i> Browse Products
+          </a>
+          <a href="https://wa.me/254795659576" target="_blank" class="btn btn-ghost btn-lg">
+            <i class="fab fa-whatsapp"></i> Chat With Us
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Happy Customers</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">6–24h</span>
+            <span class="stat-label">Delivery Time</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Genuine Codes</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <div class="hero-image-glow"></div>
+        <img
+          src="hero-ps.png"
+          alt="PlayStation characters — God of War, Horizon, Uncharted, Ratchet & Clank"
+          class="hero-ps-image"
+          draggable="false"
+        />
+        <!-- Floating badge: PS Plus -->
+        <div class="hero-badge-card badge-ps">
+          <div class="hbc-icon">
+            <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
+              <rect width="32" height="32" rx="7" fill="#003791"/>
+              <path d="M9 22V11l3 1v7l5-2V9l3 1v15l-8 3z" fill="#fff"/>
+              <path d="M20 21l6-2v3l-6 2z" fill="#FFD700"/>
+            </svg>
+          </div>
+          <div>
+            <div class="hbc-title">PS Plus</div>
+            <div class="hbc-sub">From $7.99/mo</div>
+          </div>
+        </div>
+        <!-- Floating badge: Xbox -->
+        <div class="hero-badge-card badge-xbox">
+          <div class="hbc-icon" style="background:rgba(16,124,16,0.2);">
+            <i class="fas fa-xbox" style="color:#52B043;font-size:18px;"></i>
+          </div>
+          <div>
+            <div class="hbc-title">Xbox Pass</div>
+            <div class="hbc-sub">From $9.99/mo</div>
+          </div>
+        </div>
+        <!-- Floating badge: delivery -->
+        <div class="hero-badge-card badge-delivery">
+          <div class="hbc-icon" style="background:rgba(255,215,0,0.12);">
+            <i class="fas fa-bolt" style="color:#FFD700;font-size:18px;"></i>
+          </div>
+          <div>
+            <div class="hbc-title">Fast Delivery</div>
+            <div class="hbc-sub">6–24 Hours</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-indicator">
+        <span>Scroll to explore</span>
+        <div class="scroll-dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Trust Bar ─── -->
+  <div class="trust-bar">
+    <div class="trust-container">
+      <div class="trust-item">
+        <i class="fas fa-shield-halved"></i>
+        <span>100% Authentic</span>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-clock"></i>
+        <span>6–24 Hour Delivery</span>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-envelope"></i>
+        <span>Email Delivery</span>
+      </div>
+      <div class="trust-item">
+        <i class="fab fa-whatsapp"></i>
+        <span>WhatsApp Support</span>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-globe"></i>
+        <span>All Regions</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── Products Section ─── -->
+  <section class="products-section" id="products">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-badge">Our Products</div>
+        <h2 class="section-title">Choose Your <span class="gradient-text">Gaming Plan</span></h2>
+        <p class="section-subtitle">Premium subscriptions and gift cards for PlayStation and Xbox. All genuine, all delivered within 24 hours.</p>
+      </div>
+
+      <!-- PS Plus Tabs -->
+      <div class="product-group">
+        <div class="product-group-header">
+          <div class="group-logo ps-logo">
+            <svg viewBox="0 0 180 40" width="120" height="28" fill="none">
+              <text x="0" y="30" font-family="Inter, sans-serif" font-weight="800" font-size="28" fill="#003791">Play</text>
+              <text x="72" y="30" font-family="Inter, sans-serif" font-weight="800" font-size="28" fill="#0072CE">Station</text>
+            </svg>
+          </div>
+          <span class="group-title">PlayStation Plus</span>
+        </div>
+
+        <!-- PS Plus Banner -->
+        <div class="psplus-banner">
+          <div class="psplus-banner-image-wrap">
+            <img src="psplus-banner.png" alt="PlayStation Plus — Horizon, Astro Bot, Ratchet & Clank, God of War" class="psplus-banner-image" draggable="false" />
+          </div>
+          <div class="psplus-banner-info">
+            <div class="psb-logo">
+              <svg viewBox="0 0 44 44" width="44" height="44" fill="none">
+                <rect width="44" height="44" rx="12" fill="url(#psBannerGrad)"/>
+                <path d="M12 30V17l5 1.5v9l6-2V12l5 1.5v21l-10 3.5z" fill="#fff"/>
+                <path d="M28 28l8-3v4l-8 3z" fill="#FFD700"/>
+                <defs>
+                  <linearGradient id="psBannerGrad" x1="0" y1="0" x2="44" y2="44">
+                    <stop offset="0%" stop-color="#003791"/>
+                    <stop offset="100%" stop-color="#0072CE"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span>PlayStation <strong>Plus</strong></span>
+            </div>
+            <h3 class="psb-title">Unlock the<br /><span class="gradient-text">Ultimate Library</span></h3>
+            <p class="psb-desc">Access hundreds of games, online multiplayer, monthly free titles and exclusive discounts. Pick the plan that fits your play style.</p>
+            <div class="psb-pills">
+              <span class="psb-pill">Essential</span>
+              <span class="psb-pill psb-pill-active">Extra</span>
+              <span class="psb-pill">Premium</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid">
+          <!-- PS Essential -->
+          <div class="product-card" data-product="PS Plus Essential" data-price="7.99">
+            <div class="card-glow"></div>
+            <div class="card-inner">
+              <div class="card-platform ps">
+                <i class="fas fa-gamepad"></i> PlayStation
+              </div>
+              <h3 class="card-name">Essential</h3>
+              <div class="card-price-block">
+                <div class="price-row">
+                  <span class="price-from">Monthly</span>
+                  <span class="price-value">$7.99</span>
+                </div>
+                <div class="price-row">
+                  <span class="price-from">3 Months</span>
+                  <span class="price-value">$19.99</span>
+                </div>
+                <div class="price-row">
+                  <span class="price-from">12 Months</span>
+                  <span class="price-value">$59.99</span>
+                </div>
+              </div>
+              <ul class="card-features">
+                <li><i class="fas fa-check"></i> Online Multiplayer</li>
+                <li><i class="fas fa-check"></i> Monthly Free Games</li>
+                <li><i class="fas fa-check"></i> Exclusive Discounts</li>
+                <li><i class="fas fa-check"></i> Cloud Storage 100GB</li>
+                <li class="feature-x"><i class="fas fa-times"></i> Game Catalog</li>
+                <li class="feature-x"><i class="fas fa-times"></i> Classic Games</li>
+              </ul>
+              <button class="btn btn-primary btn-block order-btn" onclick="selectProduct('PS Plus Essential')">
+                Order Now <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- PS Extra (Popular) -->
+          <div class="product-card featured" data-product="PS Plus Extra" data-price="13.99">
+            <div class="card-glow"></div>
+            <div class="popular-badge"><i class="fas fa-star"></i> Most Popular</div>
+            <div class="card-inner">
+              <div class="card-platform ps">
+                <i class="fas fa-gamepad"></i> PlayStation
+              </div>
+              <h3 class="card-name">Extra</h3>
+              <div class="card-price-block">
+                <div class="price-row">
+                  <span class="price-from">Monthly</span>
+                  <span class="price-value">$13.99</span>
+                </div>
+                <div class="price-row">
+                  <span class="price-from">3 Months</span>
+                  <span class="price-value">$39.99</span>
+                </div>
+                <div class="price-row">
+                  <span class="price-from">12 Months</span>
+                  <span class="price-value">$99.99</span>
+                </div>
+              </div>
+              <ul class="card-features">
+                <li><i class="fas fa-check"></i> Online Multiplayer</li>
+                <li><i class="fas fa-check"></i> Monthly Free Games</li>
+                <li><i class="fas fa-check"></i> Exclusive Discounts</li>
+                <li><i class="fas fa-check"></i> Cloud Storage 100GB</li>
+                <li><i class="fas fa-check"></i> Game Catalog (400+ titles)</li>
+                <li class="feature-x"><i class="fas fa-times"></i> Classic Games</li>
+              </ul>
+              <button class="btn btn-gold btn-block order-btn" onclick="selectProduct('PS Plus Extra')">
+                Order Now <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- PS Premium -->
+          <div class="product-card" data-product="PS Plus Premium" data-price="17.99">
+            <div class="card-glow"></div>
+            <div class="card-inner">
+              <div class="card-platform ps">
+                <i class="fas fa-gamepad"></i> PlayStation
+              </div>
+              <h3 class="card-name">Premium</h3>
+              <div class="card-price-block">
+                <div class="price-row">
+                  <span class="price-from">Monthly</span>
+                  <span class="price-value">$17.99</span>
+                </div>
+                <div class="price-row">
+                  <span class="price-from">3 Months</span>
+                  <span class="price-value">$49.99</span>
+                </div>
+                <div class="price-row">
+                  <span class="price-from">12 Months</span>
+                  <span class="price-value">$119.99</span>
+                </div>
+              </div>
+              <ul class="card-features">
+                <li><i class="fas fa-check"></i> Online Multiplayer</li>
+                <li><i class="fas fa-check"></i> Monthly Free Games</li>
+                <li><i class="fas fa-check"></i> Exclusive Discounts</li>
+                <li><i class="fas fa-check"></i> Cloud Storage 100GB</li>
+                <li><i class="fas fa-check"></i> Game Catalog (400+ titles)</li>
+                <li><i class="fas fa-check"></i> Classic PS1/2/3 Games</li>
+              </ul>
+              <button class="btn btn-primary btn-block order-btn" onclick="selectProduct('PS Plus Premium')">
+                Order Now <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PS Store Cinematic Banner -->
+      <div class="ps-store-strip">
+        <img src="ps-store-banner.jpg" alt="PlayStation Store — Ghost of Tsushima, Returnal, Astro Bot" class="ps-store-img" draggable="false" />
+        <div class="ps-store-overlay">
+          <div class="pss-left">
+            <div class="pss-logo">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <rect width="32" height="32" rx="8" fill="rgba(255,255,255,0.15)"/>
+                <path d="M8 22V11l3.5 1v8.5l5.5-2V10l3.5 1V28l-8.5 3z" fill="#fff"/>
+                <path d="M20.5 21l5.5-2v3L20.5 24z" fill="#FFD700"/>
+              </svg>
+              <span>PlayStation Store</span>
+            </div>
+            <p>Thousands of games. Explore, buy &amp; download instantly.</p>
+          </div>
+          <a href="#order" class="btn btn-gold">
+            <i class="fas fa-shopping-bag"></i> Order Now
+          </a>
+        </div>
+      </div>
+
+      <!-- Xbox Game Pass -->
+      <div class="product-group">
+        <div class="product-group-header">
+          <div class="group-logo xbox-logo">
+            <svg viewBox="0 0 100 40" width="80" height="28" fill="none">
+              <text x="0" y="30" font-family="Inter, sans-serif" font-weight="800" font-size="28" fill="#107C10">Xbox</text>
+            </svg>
+          </div>
+          <span class="group-title">Xbox Game Pass</span>
+        </div>
+
+        <div class="products-grid">
+          <!-- Xbox Core -->
+          <div class="product-card xbox-card" data-product="Xbox Game Pass Core" data-price="9.99">
+            <div class="card-glow green-glow"></div>
+            <div class="card-inner">
+              <div class="card-platform xbox">
+                <i class="fas fa-xbox"></i> Xbox
+              </div>
+              <h3 class="card-name">Core</h3>
+              <div class="card-price-block">
+                <div class="price-row">
+                  <span class="price-from">Monthly</span>
+                  <span class="price-value">$9.99</span>
+                </div>
+                <div class="price-row">
+                  <span class="price-from">3 Months</span>
+                  <span class="price-value">$24.99</span>
+                </div>
+                <div class="price-row">
+                  <span class="price-from">12 Months</span>
+                  <span class="price-value">$59.99</span>
+                </div>
+              </div>
+              <ul class="card-features">
+                <li><i class="fas fa-check"></i> Online Multiplayer</li>
+                <li><i class="fas fa-check"></i> Free Games Library</li>
+                <li><i class="fas fa-check"></i> Member Deals</li>
+                <li class="feature-x"><i class="fas fa-times"></i> Full Game Catalog</li>
+                <li class="feature-x"><i class="fas fa-times"></i> Day One Games</li>
+                <li class="feature-x"><i class="fas fa-times"></i> PC Gaming</li>
+              </ul>
+              <button class="btn btn-xbox btn-block order-btn" onclick="selectProduct('Xbox Game Pass Core')">
+                Order Now <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Xbox PC Game Pass -->
+          <div class="product-card xbox-card" data-product="Xbox PC Game Pass" data-price="9.99">
+            <div class="card-glow green-glow"></div>
+            <div class="card-inner">
+              <div class="card-platform xbox">
+                <i class="fas fa-xbox"></i> Xbox
+              </div>
+              <h3 class="card-name">PC Game Pass</h3>
+              <div class="card-price-block">
+                <div class="price-row">
+                  <span class="price-from">Monthly</span>
+                  <span class="price-value">$9.99</span>
+                </div>
+                <div class="price-row">
+                  <span class="price-from">3 Months</span>
+                  <span class="price-value">$29.99</span>
+                </div>
+                <div class="price-row">
+                  <span class="price-from">12 Months</span>
+                  <span class="price-value">$79.99</span>
+                </div>
+              </div>
+              <ul class="card-features">
+                <li><i class="fas fa-check"></i> 300+ PC Games</li>
+                <li><i class="fas fa-check"></i> Day One Releases</li>
+                <li><i class="fas fa-check"></i> EA Play on PC</li>
+                <li><i class="fas fa-check"></i> Cloud Gaming (PC)</li>
+                <li class="feature-x"><i class="fas fa-times"></i> Console Gaming</li>
+                <li class="feature-x"><i class="fas fa-times"></i> Online Multiplayer</li>
+              </ul>
+              <button class="btn btn-xbox btn-block order-btn" onclick="selectProduct('Xbox PC Game Pass')">
+                Order Now <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Xbox Ultimate (Popular) -->
+          <div class="product-card xbox-card featured" data-product="Xbox Game Pass Ultimate" data-price="14.99">
+            <div class="card-glow green-glow"></div>
+            <div class="popular-badge xbox-badge"><i class="fas fa-star"></i> Best Value</div>
+            <div class="card-inner">
+              <div class="card-platform xbox">
+                <i class="fas fa-xbox"></i> Xbox
+              </div>
+              <h3 class="card-name">Ultimate</h3>
+              <div class="card-price-block">
+                <div class="price-row">
+                  <span class="price-from">Monthly</span>
+                  <span class="price-value">$14.99</span>
+                </div>
+                <div class="price-row">
+                  <span class="price-from">3 Months</span>
+                  <span class="price-value">$39.99</span>
+                </div>
+                <div class="price-row">
+                  <span class="price-from">12 Months</span>
+                  <span class="price-value">$119.99</span>
+                </div>
+              </div>
+              <ul class="card-features">
+                <li><i class="fas fa-check"></i> Console + PC Games</li>
+                <li><i class="fas fa-check"></i> Day One Releases</li>
+                <li><i class="fas fa-check"></i> Online Multiplayer</li>
+                <li><i class="fas fa-check"></i> EA Play Included</li>
+                <li><i class="fas fa-check"></i> Cloud Gaming</li>
+                <li><i class="fas fa-check"></i> 400+ Game Library</li>
+              </ul>
+              <button class="btn btn-xbox-gold btn-block order-btn" onclick="selectProduct('Xbox Game Pass Ultimate')">
+                Order Now <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gift Cards -->
+      <div class="product-group">
+        <div class="product-group-header">
+          <i class="fas fa-gift gift-icon"></i>
+          <span class="group-title">Gift Cards</span>
+        </div>
+
+        <!-- Gift Card Visual Banner -->
+        <div class="giftcard-banner">
+          <div class="gcb-image-wrap">
+            <img src="psn-giftcard.png" alt="PSN Gift Cards" class="gcb-image" draggable="false" />
+            <div class="gcb-glow"></div>
+          </div>
+          <div class="gcb-info">
+            <div class="section-badge" style="margin-bottom:14px;">Instant Delivery</div>
+            <h3 class="gcb-title">PSN &amp; Xbox<br /><span class="gradient-text">Gift Cards</span></h3>
+            <p class="gcb-desc">Add funds to your PlayStation or Xbox wallet. Use for games, DLC, subscriptions, and more. Sent to your email within 6–24 hours.</p>
+            <div class="gcb-features">
+              <span><i class="fas fa-check"></i> Works on all PS5 &amp; PS4</span>
+              <span><i class="fas fa-check"></i> Any region available</span>
+              <span><i class="fas fa-check"></i> 100% genuine codes</span>
+              <span><i class="fas fa-check"></i> Email delivery</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gift-cards-grid">
+          <!-- PSN Gift Cards -->
+          <div class="gift-section">
+            <h4 class="gift-platform-title ps-title">
+              <i class="fas fa-gamepad"></i> PSN Gift Cards
+            </h4>
+            <div class="gift-amounts">
+              <div class="gift-amount-card" onclick="selectProduct('PSN Gift Card $10')">
+                <div class="amount-glow"></div>
+                <div class="amount-value">$10</div>
+                <div class="amount-label">PSN Credit</div>
+                <div class="amount-order">Order <i class="fas fa-arrow-right"></i></div>
+              </div>
+              <div class="gift-amount-card" onclick="selectProduct('PSN Gift Card $20')">
+                <div class="amount-glow"></div>
+                <div class="amount-value">$20</div>
+                <div class="amount-label">PSN Credit</div>
+                <div class="amount-order">Order <i class="fas fa-arrow-right"></i></div>
+              </div>
+              <div class="gift-amount-card" onclick="selectProduct('PSN Gift Card $25')">
+                <div class="amount-glow"></div>
+                <div class="amount-value">$25</div>
+                <div class="amount-label">PSN Credit</div>
+                <div class="amount-order">Order <i class="fas fa-arrow-right"></i></div>
+              </div>
+              <div class="gift-amount-card" onclick="selectProduct('PSN Gift Card $50')">
+                <div class="amount-glow"></div>
+                <div class="amount-value">$50</div>
+                <div class="amount-label">PSN Credit</div>
+                <div class="amount-order">Order <i class="fas fa-arrow-right"></i></div>
+              </div>
+              <div class="gift-amount-card" onclick="selectProduct('PSN Gift Card $100')">
+                <div class="amount-glow"></div>
+                <div class="amount-value">$100</div>
+                <div class="amount-label">PSN Credit</div>
+                <div class="amount-order">Order <i class="fas fa-arrow-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Xbox Gift Cards -->
+          <div class="gift-section">
+            <h4 class="gift-platform-title xbox-title">
+              <i class="fas fa-xbox"></i> Xbox Gift Cards
+            </h4>
+            <div class="gift-amounts">
+              <div class="gift-amount-card xbox-amount" onclick="selectProduct('Xbox Gift Card $15')">
+                <div class="amount-glow green-amount-glow"></div>
+                <div class="amount-value">$15</div>
+                <div class="amount-label">Xbox Credit</div>
+                <div class="amount-order">Order <i class="fas fa-arrow-right"></i></div>
+              </div>
+              <div class="gift-amount-card xbox-amount" onclick="selectProduct('Xbox Gift Card $25')">
+                <div class="amount-glow green-amount-glow"></div>
+                <div class="amount-value">$25</div>
+                <div class="amount-label">Xbox Credit</div>
+                <div class="amount-order">Order <i class="fas fa-arrow-right"></i></div>
+              </div>
+              <div class="gift-amount-card xbox-amount" onclick="selectProduct('Xbox Gift Card $50')">
+                <div class="amount-glow green-amount-glow"></div>
+                <div class="amount-value">$50</div>
+                <div class="amount-label">Xbox Credit</div>
+                <div class="amount-order">Order <i class="fas fa-arrow-right"></i></div>
+              </div>
+              <div class="gift-amount-card xbox-amount" onclick="selectProduct('Xbox Gift Card $100')">
+                <div class="amount-glow green-amount-glow"></div>
+                <div class="amount-value">$100</div>
+                <div class="amount-label">Xbox Credit</div>
+                <div class="amount-order">Order <i class="fas fa-arrow-right"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── How It Works ─── -->
+  <section class="hiw-section" id="how-it-works">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-badge">Simple Process</div>
+        <h2 class="section-title">How It <span class="gradient-text">Works</span></h2>
+        <p class="section-subtitle">Getting your gaming subscription or gift card is easy. Here's how:</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card" data-step="1">
+          <div class="step-number">01</div>
+          <div class="step-icon">
+            <i class="fas fa-mouse-pointer"></i>
+          </div>
+          <h3 class="step-title">Choose & Order</h3>
+          <p class="step-desc">Select your product, fill in your details on our simple order form, and submit your request.</p>
+          <div class="step-connector"></div>
+        </div>
+
+        <div class="step-card" data-step="2">
+          <div class="step-number">02</div>
+          <div class="step-icon">
+            <i class="fas fa-credit-card"></i>
+          </div>
+          <h3 class="step-title">We Confirm</h3>
+          <p class="step-desc">We'll reach out via WhatsApp or email to confirm your order and payment details quickly.</p>
+          <div class="step-connector"></div>
+        </div>
+
+        <div class="step-card" data-step="3">
+          <div class="step-number">03</div>
+          <div class="step-icon">
+            <i class="fas fa-shopping-cart"></i>
+          </div>
+          <h3 class="step-title">We Purchase</h3>
+          <p class="step-desc">Once confirmed, we manually purchase your subscription or gift card from official sources.</p>
+          <div class="step-connector"></div>
+        </div>
+
+        <div class="step-card" data-step="4">
+          <div class="step-number">04</div>
+          <div class="step-icon">
+            <i class="fas fa-envelope-open-text"></i>
+          </div>
+          <h3 class="step-title">Delivered to You</h3>
+          <p class="step-desc">Your code or subscription confirmation lands in your inbox within 6–24 hours. Game on!</p>
+        </div>
+      </div>
+
+      <div class="hiw-note">
+        <i class="fas fa-clock"></i>
+        <p>Orders are processed <strong>Monday–Sunday</strong>. Most orders delivered within <strong>6 hours</strong> during business hours (8AM–10PM EAT).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Order Form ─── -->
+  <section class="order-section" id="order">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-badge">Place Your Order</div>
+        <h2 class="section-title">Ready to <span class="gradient-text">Order?</span></h2>
+        <p class="section-subtitle">Fill in the form below and we'll get back to you within 6–24 hours.</p>
+      </div>
+
+      <div class="order-wrapper">
+        <div class="order-info">
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-headset"></i></div>
+            <h4>Need Help?</h4>
+            <p>Not sure which plan to pick? Chat with us on WhatsApp and we'll guide you through.</p>
+            <a href="https://wa.me/254795659576" target="_blank" class="btn btn-whatsapp">
+              <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+            </a>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+            <h4>Email Us</h4>
+            <p>You can also reach us directly via email for any queries or order updates.</p>
+            <a href="mailto:mhussein5477@gmail.com" class="btn btn-ghost">
+              <i class="fas fa-envelope"></i> mhussein5477@gmail.com
+            </a>
+          </div>
+
+          <div class="delivery-timeline">
+            <h4><i class="fas fa-clock"></i> Delivery Timeline</h4>
+            <div class="timeline-bar">
+              <div class="timeline-segment seg-fast">
+                <span>0–6h</span>
+                <small>Peak Hours</small>
+              </div>
+              <div class="timeline-segment seg-normal">
+                <span>6–24h</span>
+                <small>Standard</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-form-container">
+          <form
+            action="#"
+            id="orderForm"
+            class="order-form"
+            novalidate
+          >
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i class="fas fa-user input-icon"></i>
+                  <input type="text" id="fullName" name="Full Name" placeholder="Your full name" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i class="fas fa-envelope input-icon"></i>
+                  <input type="email" id="email" name="Email Address" placeholder="you@example.com" required />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="whatsapp">WhatsApp Number <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i class="fab fa-whatsapp input-icon"></i>
+                  <input type="tel" id="whatsapp" name="WhatsApp Number" placeholder="+254 7XX XXX XXX" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="product">Product <span class="required">*</span></label>
+                <div class="input-wrapper select-wrapper">
+                  <i class="fas fa-gamepad input-icon"></i>
+                  <select id="product" name="Product" required>
+                    <option value="" disabled selected>Select a product</option>
+                    <optgroup label="PlayStation Plus">
+                      <option value="PS Plus Essential – 1 Month">PS Plus Essential – 1 Month ($7.99)</option>
+                      <option value="PS Plus Essential – 3 Months">PS Plus Essential – 3 Months ($19.99)</option>
+                      <option value="PS Plus Essential – 12 Months">PS Plus Essential – 12 Months ($59.99)</option>
+                      <option value="PS Plus Extra – 1 Month">PS Plus Extra – 1 Month ($13.99)</option>
+                      <option value="PS Plus Extra – 3 Months">PS Plus Extra – 3 Months ($39.99)</option>
+                      <option value="PS Plus Extra – 12 Months">PS Plus Extra – 12 Months ($99.99)</option>
+                      <option value="PS Plus Premium – 1 Month">PS Plus Premium – 1 Month ($17.99)</option>
+                      <option value="PS Plus Premium – 3 Months">PS Plus Premium – 3 Months ($49.99)</option>
+                      <option value="PS Plus Premium – 12 Months">PS Plus Premium – 12 Months ($119.99)</option>
+                    </optgroup>
+                    <optgroup label="Xbox Game Pass">
+                      <option value="Xbox Game Pass Core – 1 Month">Xbox Game Pass Core – 1 Month ($9.99)</option>
+                      <option value="Xbox Game Pass Core – 3 Months">Xbox Game Pass Core – 3 Months ($24.99)</option>
+                      <option value="Xbox PC Game Pass – 1 Month">Xbox PC Game Pass – 1 Month ($9.99)</option>
+                      <option value="Xbox PC Game Pass – 3 Months">Xbox PC Game Pass – 3 Months ($29.99)</option>
+                      <option value="Xbox Game Pass Ultimate – 1 Month">Xbox Game Pass Ultimate – 1 Month ($14.99)</option>
+                      <option value="Xbox Game Pass Ultimate – 3 Months">Xbox Game Pass Ultimate – 3 Months ($39.99)</option>
+                      <option value="Xbox Game Pass Ultimate – 12 Months">Xbox Game Pass Ultimate – 12 Months ($119.99)</option>
+                    </optgroup>
+                    <optgroup label="PSN Gift Cards">
+                      <option value="PSN Gift Card – $10">PSN Gift Card – $10</option>
+                      <option value="PSN Gift Card – $20">PSN Gift Card – $20</option>
+                      <option value="PSN Gift Card – $25">PSN Gift Card – $25</option>
+                      <option value="PSN Gift Card – $50">PSN Gift Card – $50</option>
+                      <option value="PSN Gift Card – $100">PSN Gift Card – $100</option>
+                    </optgroup>
+                    <optgroup label="Xbox Gift Cards">
+                      <option value="Xbox Gift Card – $15">Xbox Gift Card – $15</option>
+                      <option value="Xbox Gift Card – $25">Xbox Gift Card – $25</option>
+                      <option value="Xbox Gift Card – $50">Xbox Gift Card – $50</option>
+                      <option value="Xbox Gift Card – $100">Xbox Gift Card – $100</option>
+                    </optgroup>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="region">Account Region <span class="required">*</span></label>
+                <div class="input-wrapper select-wrapper">
+                  <i class="fas fa-globe input-icon"></i>
+                  <select id="region" name="Account Region" required>
+                    <option value="" disabled selected>Select region</option>
+                    <option value="United States (US)">United States (US)</option>
+                    <option value="United Kingdom (UK)">United Kingdom (UK)</option>
+                    <option value="Europe (EU)">Europe (EU)</option>
+                    <option value="Australia (AU)">Australia (AU)</option>
+                    <option value="Canada (CA)">Canada (CA)</option>
+                    <option value="Middle East &amp; Africa">Middle East &amp; Africa</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="quantity">Quantity</label>
+                <div class="input-wrapper">
+                  <i class="fas fa-hashtag input-icon"></i>
+                  <input type="number" id="quantity" name="Quantity" value="1" min="1" max="10" />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="notes">Additional Notes</label>
+              <div class="input-wrapper textarea-wrapper">
+                <i class="fas fa-sticky-note input-icon input-icon-top"></i>
+                <textarea id="notes" name="Additional Notes" placeholder="Any special instructions, preferred payment method, or questions..." rows="4"></textarea>
+              </div>
+            </div>
+
+            <div class="form-agreement">
+              <label class="checkbox-label">
+                <input type="checkbox" required />
+                <span class="checkmark"></span>
+                I agree to be contacted via WhatsApp/Email for order confirmation and understand delivery takes 6–24 hours.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-xl btn-submit" id="submitBtn">
+              <i class="fas fa-paper-plane"></i>
+              <span>Submit Order Request</span>
+              <div class="btn-glow"></div>
+            </button>
+
+            <p class="form-note">
+              <i class="fas fa-lock"></i> Your information is kept private and only used to fulfill your order.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Contact Section ─── -->
+  <section class="contact-section" id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-badge">Get In Touch</div>
+        <h2 class="section-title">Contact <span class="gradient-text">Us</span></h2>
+      </div>
+
+      <div class="contact-cards">
+        <a href="https://wa.me/254795659576" target="_blank" class="contact-card whatsapp-card">
+          <div class="contact-card-icon"><i class="fab fa-whatsapp"></i></div>
+          <h4>WhatsApp</h4>
+          <p>+254 795 659 576</p>
+          <span class="contact-action">Chat Now <i class="fas fa-arrow-right"></i></span>
+        </a>
+
+        <a href="mailto:mhussein5477@gmail.com" class="contact-card email-card">
+          <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+          <h4>Email</h4>
+          <p>mhussein5477@gmail.com</p>
+          <span class="contact-action">Send Email <i class="fas fa-arrow-right"></i></span>
+        </a>
+
+        <div class="contact-card hours-card">
+          <div class="contact-card-icon"><i class="fas fa-clock"></i></div>
+          <h4>Business Hours</h4>
+          <p>Mon – Sun<br />8:00 AM – 10:00 PM EAT</p>
+          <span class="contact-action">Available Daily</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Footer ─── -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon"><i class="fas fa-gamepad"></i></div>
+          <span>Game<span class="logo-accent">Cards</span> KE</span>
+        </div>
+        <p>Premium PlayStation &amp; Xbox gift cards and subscriptions, delivered fast to your inbox.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/254795659576" target="_blank" class="social-btn whatsapp-social"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:mhussein5477@gmail.com" class="social-btn email-social"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h5>Products</h5>
+        <ul>
+          <li><a href="#products">PS Plus Essential</a></li>
+          <li><a href="#products">PS Plus Extra</a></li>
+          <li><a href="#products">PS Plus Premium</a></li>
+          <li><a href="#products">Xbox Game Pass</a></li>
+          <li><a href="#products">PSN Gift Cards</a></li>
+          <li><a href="#products">Xbox Gift Cards</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#order">Place Order</a></li>
+          <li><a href="https://wa.me/254795659576" target="_blank">WhatsApp Us</a></li>
+          <li><a href="mailto:mhussein5477@gmail.com">Email Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h5>Contact</h5>
+        <div class="footer-contact-item">
+          <i class="fab fa-whatsapp"></i>
+          <span>+254 795 659 576</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fas fa-envelope"></i>
+          <span>mhussein5477@gmail.com</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fas fa-clock"></i>
+          <span>6–24h Delivery</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 GameCards KE. All rights reserved. Not affiliated with Sony or Microsoft.</p>
+    </div>
+  </footer>
+
+  <!-- ─── WhatsApp Floating Button ─── -->
+  <a href="https://wa.me/254795659576" target="_blank" class="whatsapp-float" id="whatsappFloat" aria-label="Chat on WhatsApp">
+    <div class="wa-pulse"></div>
+    <i class="fab fa-whatsapp"></i>
+    <div class="wa-tooltip">Chat with us!</div>
+  </a>
+
+  <!-- ─── Success Toast ─── -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <div>
+      <strong>Order Submitted!</strong>
+      <p>We'll contact you within 6–24 hours.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
